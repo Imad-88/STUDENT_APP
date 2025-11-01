@@ -1,0 +1,3 @@
+- [x] Add section 4️⃣ Student Engagement Prediction Model to train_models.py
+- [x] Update final print message in train_models.py
+- [ ] Run train_models.py to train the new model
